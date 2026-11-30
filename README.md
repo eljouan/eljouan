@@ -34,5 +34,5 @@ proven, then make sure it does not come back.
 ## Contact
 
 - Website: [jouan.us](https://jouan.us)
-- LinkedIn: [in/elmehdijouan](https://www.linkedin.com/in/elmehdijouan/)
+- LinkedIn: [in/eljouan](https://www.linkedin.com/in/eljouan)
 - E-mail: [ej@jouan.us](mailto:ej@jouan.us)
