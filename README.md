@@ -25,7 +25,7 @@ proven, then make sure it does not come back.
 
 ## Free tools
 
-- **[LXRAY](https://jouan.us/upstream/lxray/)** · the X-ray for Linux servers: a full health audit with no agent
+- **[LXRAY](https://eljouan.com/upstream/lxray/)** · the X-ray for Linux servers: a full health audit with no agent
   and no Internet, and a scored HTML report with the fixes. Signed packages for apt, dnf and zypper,
   and an npm package ([@ejouan/lxray](https://www.npmjs.com/package/@ejouan/lxray)).
 - **[JNET Packet Pro](https://github.com/eljouan/jnet-packet-pro)** · free network packet analyzer for Windows:
@@ -33,6 +33,6 @@ proven, then make sure it does not come back.
 
 ## Contact
 
-- Website: [jouan.us](https://jouan.us)
+- Website: [eljouan.com](https://eljouan.com)
 - LinkedIn: [in/eljouan](https://www.linkedin.com/in/eljouan)
-- E-mail: [ej@jouan.us](mailto:ej@jouan.us)
+- E-mail: [ej@eljouan.com](mailto:ej@eljouan.com)
