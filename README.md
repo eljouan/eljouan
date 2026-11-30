@@ -18,7 +18,7 @@ proven, then make sure it does not come back.
 - **2025–2026 · Expert Linux support.** L3/L4 support on premises and in the
   cloud: boot, storage, network and kernel failures, virtualisation, fleet
   patching.
-- **2026 · Founder.** Designed and built a complete product on my own, from the
+- **2026 · Creator and developer.** Designed and built a complete product on my own, from the
   interface to the servers.
 - **Today · Senior application support engineer.** Incident and change
   management.
