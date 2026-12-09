@@ -2,9 +2,7 @@
 
 Senior system administrator based in Morocco, engineer in Computer Science & Networks (2022).
 
-I can write the application, but my passion is what happens after: how it really
-behaves in production. When something breaks, I dig until the root cause is
-proven, then make sure it does not come back.
+I keep critical systems up and hunt the bugs that bring them down, from the kernel to the app.
 
 ## Experience
 
