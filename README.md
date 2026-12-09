@@ -1,6 +1,6 @@
 # El Mehdi Jouan
 
-Senior system administrator based in Morocco, engineer in Computer Science & Networks (2022).
+Senior system administrator and infrastructure architect based in Morocco, engineer in Computer Science & Networks (2022).
 
 I keep critical systems up and hunt the bugs that bring them down, from the kernel to the app.
 
