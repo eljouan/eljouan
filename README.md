@@ -1,6 +1,6 @@
 # El Mehdi Jouan
 
-Full-stack and infrastructure engineer, based in Morocco, open to remote work.
+Senior system administrator, based in Morocco, open to remote work.
 Engineering degree in Computer Science & Networks (2022).
 
 I can write the application, but my passion is what happens after: how it really
@@ -9,19 +9,20 @@ proven, then make sure it does not come back.
 
 ## Experience
 
-- **2022–2023 · Software and production.** Developer on production web
-  applications: fixes, features, and incidents investigated end to end, from the
-  code down to the database.
-- **2023–2025 · Infrastructure.** Linux, Windows and network in enterprise
-  production: crisis calls, incident reviews, migrations, and training for more
-  than twenty engineers.
-- **2025–2026 · Expert Linux support.** L3/L4 support on premises and in the
-  cloud: boot, storage, network and kernel failures, virtualisation, fleet
-  patching.
-- **2026 · Creator and developer.** Designed and built a complete product on my own, from the
-  interface to the servers.
-- **Today · Senior application support engineer.** Incident and change
-  management.
+- **2022–2023 · Software and production.** Kept business-critical applications
+  running in production: fixes, features, and incidents investigated end to end,
+  from the containers down to the database.
+- **2023–2025 · Infrastructure operations.** Operations pilot for mission-critical
+  systems: Linux, Windows and network, crisis calls, migrations, and training for
+  more than twenty engineers.
+- **2025–2026 · Linux systems, L3/L4.** Complex production incidents on premises
+  and in the cloud: boot, storage, network and kernel failures, virtualisation,
+  fleet patching.
+- **2026 · Creator and developer.** Designed and built a complete product on my
+  own, from the interface to the servers.
+- **2026 · Infrastructure project lead.** Infrastructure topics on new and existing
+  architectures, OS administration of on-prem Windows servers, SSO and integration
+  flows.
 
 ## Free tools
 
@@ -30,6 +31,11 @@ proven, then make sure it does not come back.
   and an npm package ([@ejouan/lxray](https://www.npmjs.com/package/@ejouan/lxray)).
 - **[JNET Packet Pro](https://github.com/eljouan/jnet-packet-pro)** · free network packet analyzer for Windows:
   live capture, packet-by-packet decoding, network map, conversations and alerts.
+- **[EJ UpStream](https://eljouan.com/upstream/en/)** · free tools and field notes to troubleshoot Linux and
+  Windows servers and production applications, written from real incidents.
+- **[AI markets](https://eljouan.com/en/ai-markets/)** · tracking of publicly traded AI providers (labs, chips,
+  cloud, servers, software): delayed prices, changes over a day, a week, a month and a year, and sourced news.
+  No investment advice.
 
 ## Contact
 
